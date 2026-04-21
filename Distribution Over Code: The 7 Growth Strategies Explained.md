@@ -13,6 +13,7 @@ It’s making a stronger claim:
 * Late 2010s: **Product thinking mattered**
 * Now (AI era):
   👉 **Supply is infinite → attention is scarce**
+In Silicon Valley circa 2014, engineers were king. Then product managers. Marketing was a joke. Now, because AI has commoditized coding, the scarce and valuable skill is knowing how to get customers. His evidence: Pieter Levels ($3M+ revenue, zero employees) built his empire not just through good products, but through 750K+ followers and strong SEO. The product alone didn't do it.
 
 So:
 
