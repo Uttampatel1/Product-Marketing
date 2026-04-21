@@ -1,6 +1,8 @@
 
 # 🧠 The Real Thesis (Deeper Version)
 
+<img width="1536" height="1024" alt="ChatGPT Image Apr 21, 2026, 07_59_20 PM" src="https://github.com/user-attachments/assets/51fb0d72-3a93-4c15-8a6a-fa4d0d11c640" />
+
 The video isn’t just about “marketing matters.”
 
 It’s making a stronger claim:
